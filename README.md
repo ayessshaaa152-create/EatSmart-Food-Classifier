@@ -1,41 +1,24 @@
-# EatSmart-Food-Classifier
-AI Food Calorie Estimator
-This project is a Computer Vision-based Food Calorie Estimation System developed using TensorFlow and MobileNetV2. The model classifies food images into 19 food categories and estimates the calorie content of the detected food. The application also provides personalized dietary recommendations using BMR (Basal Metabolic Rate) calculations based on user information such as age, weight, and activity level.
+# AI Food Calorie Estimator
 
-Features
-Food image classification using MobileNetV2
-Classification of 19 food categories
-Calorie estimation for detected food items
-Confidence score for predictions
-BMR-based calorie recommendations
-Health and diet suggestions
-User-friendly Streamlit interface
-Technologies Used
-Python
-TensorFlow / Keras
-MobileNetV2
-OpenCV
-Streamlit
-NumPy
-Matplotlib
-Dataset
-Food-101 Dataset
-Custom selection of 19 food categories
-Model Architecture
-MobileNetV2 (Pretrained)
-GlobalAveragePooling2D
-Dense Layer (128 neurons, ReLU)
-Dropout (0.3)
-Softmax Output Layer
-Training Configuration
-Transfer Learning
-Adam Optimizer
-Categorical Crossentropy Loss
-Data Augmentation:
-Rotation
-Zoom
-Horizontal Flip
-10 Epochs
+A Computer Vision system that classifies food images into **19 categories**, estimates calories, and gives personalized dietary recommendations using **BMR calculations**.
+## Features
+- Food classification via **MobileNetV2** (Transfer Learning)
+- Calorie estimation with confidence scores
+- BMR-based health & diet suggestions
+- User-friendly **Streamlit** interface
 
-Nutrition tracking dashboard
-Meal history and analytics
+## Tech Stack
+`Python` `TensorFlow/Keras` `MobileNetV2` `OpenCV` `Streamlit` `NumPy`
+
+## Dataset
+Food-101 — custom subset of 19 categories
+## Model
+MobileNetV2 → GlobalAveragePooling2D → Dense(128, ReLU) → Dropout(0.3) → Softmax
+
+Trained with Adam optimizer, Categorical Crossentropy, Data Augmentation — 10 Epochs
+
+## Future Plans
+- Multi-food detection (YOLO)
+- Real-time webcam support
+- Nutrition tracking dashboard
+- Meal history & analytics
